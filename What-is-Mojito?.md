@@ -7,7 +7,7 @@
 
 Now, let's go to the boring part ⬇️😒
 
-**Terms and Conditions for use of the Software:**
+# **Terms and Conditions for use of the Software:**
 
 By downloading and/or using this project you are agreeing to this: 
 
