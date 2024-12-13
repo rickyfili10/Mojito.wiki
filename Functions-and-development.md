@@ -4,7 +4,7 @@ Inside the library, you can find many useful functions to ensure a simple interf
 This list contains the main functions provided by mojstd:
 - ***ui_print(message, duration)*** --> This function allows you to write a message on the mojito screen for a certain number of seconds (e.g ui_print("Hello World!", 2) ). If you want to leave the writing printed on the screen until it is cleared with ***screen_clear()*** you can use ui_print("Hello World", unclear)<br>
 - ***getinput()*** --> The following function draws a keyboard on the Mojito screen that can be used using the joystick or the "Key" keys.
-they will do:
+they will do:<br>
     Key1 -> Del<br>
     Key2 -> Space<br>
     Key3 -> Enter<br>
