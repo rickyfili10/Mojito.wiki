@@ -10,4 +10,4 @@ they will do:<br><br>
     Key3 -> Enter<br><br>
 - ***bk()*** --> This function is used to map the "Key" keys so that when one of them is pressed, an action like "break" happens. It is used as follows:<br>
 if bk():<br>
-   (code)
+...(code)
