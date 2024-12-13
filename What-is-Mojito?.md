@@ -5,7 +5,6 @@
 
 
 
-Now, let's go to the boring part ⬇️😒
 
 # **Terms and Conditions for use of the Software:**
 
