@@ -10,7 +10,7 @@
 
 By downloading and/or using this project you are agreeing to this: 
 
-**_The authors take NO responsibility and liability for how you use any of the tools/source code/any files provided. The authors and anyone affiliated with will not be liable for any losses and/or damages in connection or other type of damages with use of ANY Tools provided with Mojito. DO NOT use Mojito if you don't have the permission to do that._**
+**_ BY DOWNLOADING AND USING THIS SOFTWARE, YOU ACKNOWLEDGE AND AGREE THAT ANY AND ALL RESPONSIBILITY, INCLUDING LEGAL OR CRIMINAL LIABILITY, RESTS SOLELY WITH YOU, IN ALL JURISDICTIONS WORLDWIDE. THE AUTHORS AND CONTRIBUTORS WILL NOT ASSUME ANY RESPONSIBILITY FOR LOSS OF CONNECTIONS/INCREASE IN NETWORK TRAFFIC/NON-RESPECT FOR THE PRIVACY OF OTHERS AND ANYTHING ELSE THAT MAY BE DONE WITH THIS TOOL. UNDER NO CIRCUMSTANCES SHALL THE AUTHORS BE HELD LIABLE FOR ANY USE OR MISUSE OF THIS SOFTWARE, REGARDLESS OF LOCAL LAWS OR REGULATIONS._**
 
 **USE IT AT YOUR OWN RISK.**
 
