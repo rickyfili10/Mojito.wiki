@@ -17,6 +17,3 @@ By downloading and/or using this project you are agreeing to this:
 This project is under **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**. For more information, read the LICENCE file or contact a Mojito developer --> @rickyfili10 or @Lif28.
 
 After this, I wish you a good continuation reading the wiki or using Mojito!
-
-PS:
-I know no one will read this paragraph 
