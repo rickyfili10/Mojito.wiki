@@ -7,7 +7,8 @@ import sys
 import os
 
 # After, write this (you can copy and paste) and then import the libraries provided by Mojito
-parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
+# If the plugin is in "plugins/boot" write '../..' at the end of the above code, otherwise '..' is enough
 sys.path.insert(0, parent_dir)
 
 import libs.mojstd
