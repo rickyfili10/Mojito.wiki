@@ -15,7 +15,7 @@ import mojstd
 ui_print("Hello World!")
 
 ```
-Good! But if i want to update that?
+"Good! But if i want to update that?" <br>
 There is a simple solution. Just add to Mojito/src/repos.txt your git url and your plugin directory, like here:<br><br>
 
 */home/kali/Mojito/src/repos.txt*
