@@ -23,7 +23,7 @@ There is a simple solution. Just add to Mojito/src/repos.txt your git url and yo
 [...]
 https://github.com/Name/{Plugin name}, /home/kali/Mojito/src/plugins/{Plugin name}
 ```
-To do that automatically, just put that in you Plugin:
+To do that automatically, just put this in your code:
 ```
 
 repos_path = '/home/kali/Mojito/src/repos.txt'
