@@ -13,4 +13,17 @@ if bk():<br>
 ...(code)...<br><br>
 
 
-- ***show_image(image, exit_event)*** --> 
+- ***getYN(text)*** --> This function display a box with 2 buttons and a text on the top of the screen where the user can choise yes or no. example:<br><br>
+
+-------
+Are you 21 years old? 
+
+---   ---
+YES   NO
+---   ---
+
+--------<br><br>
+
+the function will return the choised answare. The use should be like: <br><br>
+question = getYN("ask a yes/no question")
+ui_print(question) # that will print the answare.
