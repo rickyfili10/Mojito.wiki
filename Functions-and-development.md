@@ -18,7 +18,7 @@ if bk():<br>
 -------
 Are you 21 years old? 
 
---- |---
+--- | ---
 YES | NO
 --- |  ---
 
