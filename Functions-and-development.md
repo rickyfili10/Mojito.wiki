@@ -18,11 +18,11 @@ if bk():<br>
 -------
 Are you 21 years old? 
 
----   ---
-YES   NO
----   ---
+--- |---
+YES | NO
+--- |  ---
 
---------<br><br>
+<br><br>
 
 the function will return the choised answare. The use should be like: <br><br>
 question = getYN("ask a yes/no question")
