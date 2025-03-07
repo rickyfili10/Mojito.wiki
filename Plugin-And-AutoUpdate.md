@@ -10,7 +10,7 @@ import os
 parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '/home/kali/Mojito/src/libs'))
 sys.path.insert(0, parent_dir)
 
-import mojstd
+from mojstd import *
 
 ui_print("Hello World!")
 
