@@ -14,6 +14,6 @@ By downloading and/or using this project you are agreeing to this:
 ### _We, @rickyfili10 and @Lif28, the authors and developers of Mojito, do not guarantee that the tools inside it will work completely bug-free and we do not guarantee the safety of being anonymous/undetected when performing an attack on a device or service._
 **USE IT AT YOUR OWN RISK.**
 
-This project is under **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**. For more information, read the LICENCE file or contact a Mojito developer --> @rickyfili10 or @Lif28.
+This project is under **BlacKat Custom Licence (BKL)**. For more information, read the LICENCE file or contact a Mojito developer --> @rickyfili10 or @Lif28.
 
 After this, I wish you a good continuation reading the wiki or using Mojito!
